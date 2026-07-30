@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.vite/
+*.local
+.env
+.env.*
+!.env.example
+.DS_Store
+.playwright-mcp/
+
+# Design reference material, kept out of the repo on purpose
+redengine-demo/

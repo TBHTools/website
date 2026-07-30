@@ -1,757 +1,184 @@
-<!DOCTYPE html>
-<html lang="pt-BR" prefix="og: https://ogp.me/ns#">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<!doctype html>
+<html lang="en" prefix="og: https://ogp.me/ns#">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-<!-- ===== Primary SEO ===== -->
-<title>Nyx — Um launcher para todas as suas ferramentas de jogo</title>
-<meta name="description" content="Nyx é o launcher que reúne cheats, automação, bots companheiros e calculadoras num só lugar. Instala, atualiza e roda cada ferramenta com status de detecção ao vivo. Windows 10 e 11, login com Discord.">
-<meta name="keywords" content="Nyx, Nyx launcher, launcher de cheats, automação para jogos, bots companheiros, calculadoras de jogo, status de detecção, undetected, TBH Tools, Task Bar Hero">
-<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
-<meta name="author" content="Nyx">
-<link rel="canonical" href="https://nyx.thur.dev/">
+    <!-- ===== Primary SEO ===== -->
+    <title>Nyx — One launcher for all your game tools</title>
+    <meta
+      name="description"
+      content="Nyx is the launcher that keeps cheats, automation, companion bots and calculators in one place. It installs, updates and runs every tool, and shows a live detection status for each one. Windows 10 and 11, Discord sign-in."
+    />
+    <meta
+      name="keywords"
+      content="Nyx, Nyx launcher, cheat launcher, game automation, companion bots, game calculators, detection status, undetected, TBH Tools, Task Bar Hero"
+    />
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+    <meta name="author" content="Nyx" />
+    <link rel="canonical" href="https://nyx.thur.dev/" />
 
-<!-- ===== Open Graph ===== -->
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://nyx.thur.dev/">
-<meta property="og:title" content="Nyx — Um launcher para todas as suas ferramentas de jogo">
-<meta property="og:description" content="Cheats, automação, bots e utilitários num só launcher. Instala, atualiza e roda tudo com status de detecção ao vivo.">
-<meta property="og:image" content="https://nyx.thur.dev/assets/og.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Nyx — um launcher, todas as suas ferramentas">
-<meta property="og:site_name" content="Nyx">
-<meta property="og:locale" content="pt_BR">
+    <!-- ===== Open Graph ===== -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://nyx.thur.dev/" />
+    <meta property="og:title" content="Nyx — One launcher for all your game tools" />
+    <meta
+      property="og:description"
+      content="Cheats, automation, bots and utilities in a single launcher. Install, update and run everything with a live detection status."
+    />
+    <meta property="og:image" content="https://nyx.thur.dev/assets/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Nyx — one launcher, all your tools" />
+    <meta property="og:site_name" content="Nyx" />
+    <meta property="og:locale" content="en_US" />
 
-<!-- ===== Twitter Card ===== -->
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Nyx — Um launcher para todas as suas ferramentas de jogo">
-<meta name="twitter:description" content="Cheats, automação, bots e utilitários num só launcher. Instala, atualiza e roda tudo com status de detecção ao vivo.">
-<meta name="twitter:image" content="https://nyx.thur.dev/assets/og.png">
-<meta name="twitter:image:alt" content="Nyx — um launcher, todas as suas ferramentas">
+    <!-- ===== Twitter Card ===== -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Nyx — One launcher for all your game tools" />
+    <meta
+      name="twitter:description"
+      content="Cheats, automation, bots and utilities in a single launcher. Install, update and run everything with a live detection status."
+    />
+    <meta name="twitter:image" content="https://nyx.thur.dev/assets/og.png" />
+    <meta name="twitter:image:alt" content="Nyx — one launcher, all your tools" />
 
-<!-- ===== Favicon / Icons ===== -->
-<link rel="icon" href="assets/favicon.ico" sizes="any">
-<link rel="icon" type="image/png" href="assets/favicon.png">
-<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<meta name="theme-color" content="#9CD45B">
-<meta name="msapplication-TileColor" content="#000000">
-<meta name="application-name" content="Nyx">
+    <!-- ===== Favicon / Icons ===== -->
+    <link rel="icon" href="/assets/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" href="/assets/favicon.png" />
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+    <meta name="theme-color" content="#9CD45B" />
+    <meta name="msapplication-TileColor" content="#000000" />
+    <meta name="application-name" content="Nyx" />
 
-<!-- ===== JSON-LD Structured Data ===== -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "SoftwareApplication",
-      "@id": "https://nyx.thur.dev/#software",
-      "name": "Nyx",
-      "alternateName": "Nyx Launcher",
-      "description": "Launcher desktop que centraliza um catálogo de ferramentas de jogo — cheats, automação, bots companheiros e calculadoras. Instala, atualiza, abre e fecha cada ferramenta, e mostra o status de detecção ao vivo.",
-      "url": "https://nyx.thur.dev/",
-      "applicationCategory": "GameApplication",
-      "operatingSystem": "Windows 10, Windows 11",
-      "offers": [
-        {
-          "@type": "Offer",
-          "name": "Starter",
-          "price": "9.90",
-          "priceCurrency": "BRL",
-          "description": "7 dias de acesso a uma ferramenta do catálogo Nyx",
-          "availability": "https://schema.org/InStock"
-        },
-        {
-          "@type": "Offer",
-          "name": "Basic",
-          "price": "19.90",
-          "priceCurrency": "BRL",
-          "description": "30 dias de acesso a uma ferramenta do catálogo Nyx",
-          "availability": "https://schema.org/InStock"
-        },
-        {
-          "@type": "Offer",
-          "name": "Pro",
-          "price": "39.90",
-          "priceCurrency": "BRL",
-          "description": "90 dias de acesso a uma ferramenta do catálogo Nyx — melhor custo por dia",
-          "availability": "https://schema.org/InStock"
-        }
-      ],
-      "featureList": [
-        "Catálogo multi-categoria: cheats, automação, bots companheiros e calculadoras",
-        "Status de detecção ao vivo em cada ferramenta",
-        "Instalação, atualização, abertura e fechamento gerenciados pelo launcher",
-        "Login com Discord",
-        "Changelog por ferramenta e notificações da conta",
-        "Ferramentas gratuitas no tier freemium",
-        "Assinatura por ferramenta via Mercado Pago"
-      ],
-      "screenshot": "https://nyx.thur.dev/assets/og.png",
-      "image": "https://nyx.thur.dev/assets/logo.png",
-      "inLanguage": "pt-BR",
-      "author": {
-        "@type": "Organization",
-        "@id": "https://nyx.thur.dev/#org"
+    <!-- ===== JSON-LD Structured Data ===== -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "SoftwareApplication",
+            "@id": "https://nyx.thur.dev/#software",
+            "name": "Nyx",
+            "alternateName": "Nyx Launcher",
+            "description": "Desktop launcher that hosts a catalog of game tools — cheats, automation, companion bots and calculators. It installs, updates, launches and closes each tool, and surfaces a live detection status for every one of them.",
+            "url": "https://nyx.thur.dev/",
+            "applicationCategory": "GameApplication",
+            "operatingSystem": "Windows 10, Windows 11",
+            "offers": {
+              "@type": "Offer",
+              "name": "Pro",
+              "price": "49.90",
+              "priceCurrency": "BRL",
+              "description": "30 days of access to a Nyx catalog tool, with the launcher download unlocked",
+              "availability": "https://schema.org/InStock"
+            },
+            "featureList": [
+              "Multi-category catalog: cheats, automation, companion bots and calculators",
+              "Live detection status on every tool",
+              "Install, update, launch and close handled by the launcher",
+              "Discord sign-in",
+              "Per-tool changelog and account notifications",
+              "Free tools on the freemium tier",
+              "Per-tool subscription through Mercado Pago"
+            ],
+            "screenshot": "https://nyx.thur.dev/assets/og.png",
+            "image": "https://nyx.thur.dev/assets/logo.png",
+            "inLanguage": "en",
+            "author": { "@type": "Organization", "@id": "https://nyx.thur.dev/#org" }
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://nyx.thur.dev/#org",
+            "name": "Nyx",
+            "url": "https://nyx.thur.dev/",
+            "logo": "https://nyx.thur.dev/assets/logo.png",
+            "sameAs": ["https://discord.gg/FCMmgRSVbf"]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://nyx.thur.dev/#website",
+            "url": "https://nyx.thur.dev/",
+            "name": "Nyx",
+            "description": "One launcher for all your game tools",
+            "inLanguage": "en",
+            "publisher": { "@id": "https://nyx.thur.dev/#org" }
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What is Nyx?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Nyx is a Windows launcher that acts as the hub for a catalog of game tools — cheats, automation, companion bots and calculators. It installs, updates, launches and closes each tool and shows the detection status of all of them. One account, one launcher, many tools."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How do I download the launcher?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "The launcher is not a public download. You sign in with Discord, pick up a plan, and the build unlocks in your dashboard right after the payment clears. That keeps every install tied to an account we can support."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Which system does Nyx run on?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Nyx runs on Windows 10 and 11. There is no macOS or Linux build today."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How do I sign in?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Sign-in is handled with Discord — it is the only way in. There is no email and password flow, and none is planned."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What does the detection status mean?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Every tool in the catalog carries its own status: Undetected when it is working normally, Own risk while it is being tested, and Detected once it has been disabled. The status sits in front of you before you launch anything."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How does billing work?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Each tool carries its own subscription with its own access window, and your dashboard counts down the time left on every licence. Payment goes through Mercado Pago; crypto is planned but not shipped yet. Some tools are free on the freemium tier."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Does TBH Tools still exist?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes — TBH Tools became one of the tools in the catalog. The TBHTools name is no longer the brand of the hub; the brand is Nyx, and TBH Tools is the Task Bar Hero automation that runs inside it, with everything it already had."
+                }
+              }
+            ]
+          }
+        ]
       }
-    },
-    {
-      "@type": "Organization",
-      "@id": "https://nyx.thur.dev/#org",
-      "name": "Nyx",
-      "url": "https://nyx.thur.dev/",
-      "logo": "https://nyx.thur.dev/assets/logo.png",
-      "sameAs": ["https://discord.gg/FCMmgRSVbf"]
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://nyx.thur.dev/#website",
-      "url": "https://nyx.thur.dev/",
-      "name": "Nyx",
-      "description": "Um launcher para todas as suas ferramentas de jogo",
-      "inLanguage": "pt-BR",
-      "publisher": {
-        "@id": "https://nyx.thur.dev/#org"
-      }
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "O que é o Nyx?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Nyx é um launcher para Windows que funciona como hub de um catálogo de ferramentas de jogo — cheats, automação, bots companheiros e calculadoras. Ele instala, atualiza, abre e fecha cada ferramenta e mostra o status de detecção de todas elas. Uma conta, um launcher, várias ferramentas."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Em qual sistema o Nyx funciona?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "O Nyx roda em Windows 10 e 11. Não existe build para Mac ou Linux hoje."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Como eu entro na minha conta?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "O login é feito com Discord — é a única forma de entrar. Não existe cadastro com e-mail e senha, e não está nos planos."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "O que significa o status de detecção?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Cada ferramenta do catálogo carrega um status próprio: Undetected quando está funcionando normalmente, Own risk quando está em teste, e Detected quando foi desativada. O status fica visível antes de você abrir a ferramenta, não escondido num submenu."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Como funciona o pagamento?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Cada ferramenta tem a própria assinatura, com janela de acesso de 7, 30 ou 90 dias. Algumas ferramentas são gratuitas no tier freemium. O pagamento é feito por Mercado Pago dentro do próprio launcher; pagamento em cripto está planejado, mas ainda não foi lançado."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Preciso baixar cada ferramenta separado?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Não. Você baixa só o Nyx. O launcher cuida de instalar, atualizar e abrir cada ferramenta do catálogo, com o progresso aparecendo ao vivo na tela."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "O TBH Tools continua existindo?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sim — o TBH Tools virou uma das ferramentas do catálogo. O nome TBHTools deixou de ser a marca do hub; agora a marca é Nyx, e o TBH Tools é a automação de Task Bar Hero que roda dentro dele, com tudo que já tinha."
-          }
-        }
-      ]
-    }
-  ]
-}
-</script>
+    </script>
 
-<!-- ===== Fonts ===== -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
-<script>document.documentElement.classList.add('anim');</script>
-</head>
-<body>
-
-<div class="bg-fx"><div class="glow g1"></div><div class="glow g2"></div><div class="glow g3"></div></div>
-<div class="bg-grid"></div>
-<div class="bg-noise"></div>
-
-<!-- ===== NAV ===== -->
-<nav class="nav" aria-label="Navegação principal">
-  <div class="nav-inner">
-    <a class="brand" href="#top" aria-label="Nyx — início">
-      <img src="assets/logo-icon.png" alt="Logo do Nyx" width="34" height="34">
-      <b>Nyx</b>
-    </a>
-    <div class="nav-links" role="list">
-      <a href="#recursos" role="listitem">Recursos</a>
-      <a href="#catalogo" role="listitem">Catálogo</a>
-      <a href="#precos" role="listitem">Preços</a>
-      <a href="#faq" role="listitem">FAQ</a>
-    </div>
-    <div class="nav-cta">
-      <a class="btn btn-ghost btn-pill" href="https://discord.gg/FCMmgRSVbf" target="_blank" rel="noopener noreferrer" aria-label="Entrar no Discord do Nyx">Discord</a>
-      <a class="btn btn-primary btn-pill" href="#precos" aria-label="Baixar o launcher do Nyx">Baixar</a>
-      <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-drawer">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
-      </button>
-    </div>
-  </div>
-</nav>
-<div class="drawer" id="mobile-drawer" role="dialog" aria-label="Menu de navegação" aria-hidden="true">
-  <a href="#recursos">Recursos</a>
-  <a href="#catalogo">Catálogo</a>
-  <a href="#precos">Preços</a>
-  <a href="#faq">FAQ</a>
-  <a class="btn btn-discord btn-pill" href="https://discord.gg/FCMmgRSVbf" target="_blank" rel="noopener noreferrer">Entrar no Discord</a>
-  <a class="btn btn-primary btn-pill" href="#precos">Ver planos</a>
-</div>
-
-<!-- ===== HERO ===== -->
-<header id="top" class="hero">
-  <div class="hero-deco" aria-hidden="true">
-    <div class="ghost gh1"><i></i><i></i><i></i></div>
-    <div class="ghost gh2"><i></i><i></i><i></i></div>
-    <div class="ghost gh3"><i></i><i></i><i></i></div>
-    <div class="float-pill fp1">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l7 4v5c0 4.4-3 8.3-7 9-4-.7-7-4.6-7-9V7l7-4z"/></svg>
-      Status ao vivo
-    </div>
-    <div class="float-pill fp2">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 1 1-3-6.7M21 4v4h-4"/></svg>
-      Auto-update
-    </div>
-    <div class="float-pill fp3">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 13l4 4L19 7"/></svg>
-      Um só login
-    </div>
-  </div>
-
-  <div class="wrap">
-    <div class="hero-chip reveal">
-      <img src="assets/logo-icon.png" alt="" width="24" height="24" aria-hidden="true">
-      Nyx Launcher para <b>Windows</b>
-    </div>
-    <h1 class="reveal d1"><span class="fade-text">Um launcher.</span><br><span class="grad-text">Todas as suas ferramentas.</span></h1>
-    <p class="sub reveal d2">Cheats, automação, bots companheiros e calculadoras — o Nyx instala, atualiza e abre cada ferramenta do catálogo, e deixa o status de detecção de todas elas na sua frente.</p>
-
-    <div class="hero-cta reveal d3">
-      <div class="capsule">
-        <span class="cap-label">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14"/></svg>
-          Windows 10 &amp; 11
-        </span>
-        <a class="btn btn-primary btn-pill" href="#precos" aria-label="Baixar o launcher do Nyx">Baixar o launcher</a>
-      </div>
-      <a class="btn btn-discord btn-lg btn-pill" href="https://discord.gg/FCMmgRSVbf" target="_blank" rel="noopener noreferrer" aria-label="Entrar no servidor Discord do Nyx">
-        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.5 3l-.2.4a18 18 0 0 1 4.2 1.3 18.7 18.7 0 0 0-16-.0A18 18 0 0 1 7.7 3.4L7.5 3A19.8 19.8 0 0 0 2.7 4.4 20.3 20.3 0 0 0 .2 17.9a19.9 19.9 0 0 0 6 3 14.5 14.5 0 0 0 1.3-2.1 12.9 12.9 0 0 1-2-1l.5-.4a14.2 14.2 0 0 0 12.1 0l.5.4a12.9 12.9 0 0 1-2 1A14.5 14.5 0 0 0 16.8 21a19.9 19.9 0 0 0 6-3 20.3 20.3 0 0 0-2.5-13.5ZM8.3 14.6c-1.2 0-2.1-1.1-2.1-2.4s.9-2.4 2.1-2.4 2.2 1.1 2.1 2.4-.9 2.4-2.1 2.4Zm7.4 0c-1.2 0-2.1-1.1-2.1-2.4s.9-2.4 2.1-2.4 2.2 1.1 2.1 2.4-.9 2.4-2.1 2.4Z"/></svg>
-        Entrar no Discord
-      </a>
-    </div>
-
-    <div class="hero-meta reveal d4" aria-label="Destaques do produto">
-      <span><span class="dot" aria-hidden="true"></span>Login com Discord</span>
-      <span>· Status de detecção visível</span>
-      <span>· Atualização automática</span>
-      <span>· Ferramentas grátis no catálogo</span>
-    </div>
-
-    <!-- launcher showcase — CSS representation of the real Nyx launcher -->
-    <div class="showcase reveal d2">
-      <div class="showcase-frame" role="img" aria-label="Representação da interface do launcher Nyx: catálogo de ferramentas com status de detecção">
-        <div class="win-bar" aria-hidden="true">
-          <div class="dots"><i></i><i></i><i></i></div>
-          <span class="title">NYX — LAUNCHER</span>
-          <div class="wb-right">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/></svg>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg>
-          </div>
-        </div>
-
-        <div class="app-mock" aria-hidden="true">
-          <aside class="am-side">
-            <div class="am-logo"><img src="assets/logo-icon.png" alt="" width="34" height="34"></div>
-            <div class="am-ic on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12l9-8 9 8v8a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></div>
-            <div class="am-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h10"/></svg></div>
-            <div class="am-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h9l4 4v14H6zM15 3v4h4"/></svg></div>
-            <div class="am-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v3m0 12v3M4.2 4.2l2.1 2.1m11.4 11.4l2.1 2.1M3 12h3m12 0h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/><circle cx="12" cy="12" r="3.2"/></svg></div>
-            <div class="am-spacer"></div>
-            <div class="am-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 1 0 6 8c0 7-3 8-3 8h18s-3-1-3-8M13.7 21a2 2 0 0 1-3.4 0"/></svg></div>
-          </aside>
-
-          <div class="am-main">
-            <div class="am-head">
-              <div>
-                <h4>Catálogo</h4>
-                <span class="am-sub">1 ativa · novas a caminho</span>
-              </div>
-              <span class="am-user"><span class="av"></span>você</span>
-            </div>
-            <div class="am-body">
-              <div class="am-card">
-                <div class="am-card-top">
-                  <div class="am-thumb accent"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a4 4 0 0 1-5.4 5.4L4 17l3 3 5.3-5.3a4 4 0 0 0 5.4-5.4l-2.3 2.3-2-2 2.3-2.3z"/></svg></div>
-                  <div class="am-meta">
-                    <div class="am-name"><b>TBH Tools</b><span class="pill pill-ok"><i></i>Undetected</span></div>
-                    <div class="am-tag">Automação para Task Bar Hero</div>
-                  </div>
-                  <div class="am-act"><span class="am-owned"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M5 13l4 4L19 7"/></svg>Instalada</span></div>
-                </div>
-                <div class="am-prog">
-                  <div class="pr-top"><span>Atualizando</span><span>v1.4.2</span></div>
-                  <div class="pr-track"><div class="pr-fill"></div></div>
-                </div>
-              </div>
-
-              <div class="am-card">
-                <div class="am-card-top">
-                  <div class="am-thumb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 12h4m-2-2v4m6-1h.01M17 12h.01"/><rect x="2" y="7" width="20" height="11" rx="4"/></svg></div>
-                  <div class="am-meta">
-                    <div class="am-name"><b>Cheats &amp; loaders</b><span class="pill pill-mut"><i></i>Em breve</span></div>
-                    <div class="am-tag">Categoria a caminho do catálogo</div>
-                  </div>
-                  <div class="am-act"><button class="am-btn sec" type="button" tabindex="-1">Aguardando</button></div>
-                </div>
-              </div>
-
-              <div class="am-card">
-                <div class="am-card-top">
-                  <div class="am-thumb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 4v4M8 14h.01M16 14h.01"/></svg></div>
-                  <div class="am-meta">
-                    <div class="am-name"><b>Bots companheiros</b><span class="pill pill-mut"><i></i>Em breve</span></div>
-                    <div class="am-tag">Categoria a caminho do catálogo</div>
-                  </div>
-                  <div class="am-act"><button class="am-btn sec" type="button" tabindex="-1">Aguardando</button></div>
-                </div>
-              </div>
-
-              <div class="am-card">
-                <div class="am-card-top">
-                  <div class="am-thumb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M8 7h8M8 12h3m5 0h.01M8 16h3m5 0h.01"/></svg></div>
-                  <div class="am-meta">
-                    <div class="am-name"><b>Calculadoras</b><span class="pill pill-mut"><i></i>Em breve</span></div>
-                    <div class="am-tag">Categoria a caminho do catálogo</div>
-                  </div>
-                  <div class="am-act"><button class="am-btn sec" type="button" tabindex="-1">Aguardando</button></div>
-                </div>
-              </div>
-            </div>
-
-            <div class="am-log">
-              <div class="feed-head">
-                <span class="lbl">Eventos do launcher</span>
-                <span class="live"><i></i> AO VIVO</span>
-              </div>
-              <div class="feed-list" id="feed"></div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <div class="strip reveal" aria-label="Categorias do catálogo">
-    <div class="wrap">
-      <span class="st-lbl">Um catálogo</span>
-      <span class="cat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 12h4m-2-2v4m6-1h.01M17 12h.01"/><rect x="2" y="7" width="20" height="11" rx="4"/></svg>Cheats &amp; loaders</span>
-      <span class="cat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7M21 4v4h-4"/></svg>Automação</span>
-      <span class="cat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 4v4M8 14h.01M16 14h.01"/></svg>Bots companheiros</span>
-      <span class="cat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M8 7h8M8 12h3m5 0h.01M8 16h3m5 0h.01"/></svg>Calculadoras</span>
-      <span class="cat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 1-5.4 5.4L4 17l3 3 5.3-5.3a4 4 0 0 0 5.4-5.4l-2.3 2.3-2-2 2.3-2.3z"/></svg>Utilitários</span>
-    </div>
-  </div>
-</header>
-
-<!-- ===== FEATURES (bento) ===== -->
-<section id="recursos" class="features" aria-labelledby="feat-heading">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <span class="eyebrow">Recursos</span>
-      <h2 id="feat-heading">Um hub, não mais um loader</h2>
-      <p>O Nyx foi feito pra carregar um catálogo que cresce — com o que importa pra quem já sabe o que está fazendo sempre à vista.</p>
-    </div>
-
-    <div class="bento reveal">
-      <div class="bento-banner">
-        <div class="bars" aria-hidden="true">
-          <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
-          <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
-          <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
-        </div>
-        <h2>Construído pra entregar</h2>
-      </div>
-
-      <div class="bento-grid" role="list">
-        <!-- 1. detection status -->
-        <article class="bento-cell" role="listitem">
-          <div class="bc-visual" aria-hidden="true">
-            <div class="v-status">
-              <div class="row"><span class="sq"></span>Ferramenta A<span class="pill pill-ok"><i></i>Undetected</span></div>
-              <div class="row"><span class="sq"></span>Ferramenta B<span class="pill pill-warn"><i></i>Own risk</span></div>
-              <div class="row"><span class="sq"></span>Ferramenta C<span class="pill pill-bad"><i></i>Detected</span></div>
-            </div>
-          </div>
-          <div class="bc-body">
-            <span class="lbl">Status de detecção</span>
-            <h3>Cada ferramenta carrega o próprio status, visível antes de você abrir. <span class="tail">Nada de descobrir depois.</span></h3>
-          </div>
-        </article>
-
-        <!-- 2. lifecycle -->
-        <article class="bento-cell" role="listitem">
-          <div class="bc-visual" aria-hidden="true">
-            <div class="v-lifecycle">
-              <div class="step on"><span class="cir"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14"/></svg></span><span>instalar</span></div>
-              <div class="step on"><span class="cir"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 1 1-3-6.7M21 4v4h-4"/></svg></span><span>atualizar</span></div>
-              <div class="step"><span class="cir"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span><span>abrir</span></div>
-              <div class="step"><span class="cir"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg></span><span>fechar</span></div>
-            </div>
-          </div>
-          <div class="bc-body">
-            <span class="lbl">Ciclo completo</span>
-            <h3>Instala, atualiza, abre e fecha cada ferramenta com o progresso ao vivo na tela. <span class="tail">Você só clica.</span></h3>
-          </div>
-        </article>
-
-        <!-- 3. multi-category -->
-        <article class="bento-cell" role="listitem">
-          <div class="bc-visual" aria-hidden="true">
-            <div class="v-cats">
-              <span class="hot">Automação</span>
-              <span>Cheats</span>
-              <span>Bots companheiros</span>
-              <span>Calculadoras</span>
-              <span>Utilitários</span>
-              <span>+ novas</span>
-            </div>
-          </div>
-          <div class="bc-body">
-            <span class="lbl">Multi-categoria</span>
-            <h3>Um catálogo heterogêneo por trás de um único login e um único launcher. <span class="tail">Não é um loader de um produto só.</span></h3>
-          </div>
-        </article>
-
-        <!-- 4. discord auth -->
-        <article class="bento-cell" role="listitem">
-          <div class="bc-visual" aria-hidden="true">
-            <div class="v-auth">
-              <span class="dbtn">
-                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.5 3l-.2.4a18 18 0 0 1 4.2 1.3 18.7 18.7 0 0 0-16-.0A18 18 0 0 1 7.7 3.4L7.5 3A19.8 19.8 0 0 0 2.7 4.4 20.3 20.3 0 0 0 .2 17.9a19.9 19.9 0 0 0 6 3 14.5 14.5 0 0 0 1.3-2.1 12.9 12.9 0 0 1-2-1l.5-.4a14.2 14.2 0 0 0 12.1 0l.5.4a12.9 12.9 0 0 1-2 1A14.5 14.5 0 0 0 16.8 21a19.9 19.9 0 0 0 6-3 20.3 20.3 0 0 0-2.5-13.5ZM8.3 14.6c-1.2 0-2.1-1.1-2.1-2.4s.9-2.4 2.1-2.4 2.2 1.1 2.1 2.4-.9 2.4-2.1 2.4Zm7.4 0c-1.2 0-2.1-1.1-2.1-2.4s.9-2.4 2.1-2.4 2.2 1.1 2.1 2.4-.9 2.4-2.1 2.4Z"/></svg>
-                Entrar com Discord
-              </span>
-              <span class="note">sem e-mail · sem senha</span>
-            </div>
-          </div>
-          <div class="bc-body">
-            <span class="lbl">Um só login</span>
-            <h3>Login com Discord e pronto — a mesma conta libera tudo que você tem acesso. <span class="tail">Sem cadastro pra preencher.</span></h3>
-          </div>
-        </article>
-
-        <!-- 5. changelog -->
-        <article class="bento-cell" role="listitem">
-          <div class="bc-visual" aria-hidden="true">
-            <div class="v-log">
-              <div class="entry"><span class="ver">v1.4.2</span><span class="txt">Correções de estabilidade</span><span class="when">hoje</span></div>
-              <div class="entry"><span class="ver">v1.4.0</span><span class="txt">Novo ciclo de farm</span><span class="when">3d</span></div>
-              <div class="entry"><span class="ver">v1.3.7</span><span class="txt">Ajuste de detecção</span><span class="when">1sem</span></div>
-            </div>
-          </div>
-          <div class="bc-body">
-            <span class="lbl">Changelog &amp; avisos</span>
-            <h3>Changelog por ferramenta e notificações da conta, buscados ao vivo. <span class="tail">Você sabe o que mudou.</span></h3>
-          </div>
-        </article>
-
-        <!-- 6. payment -->
-        <article class="bento-cell" role="listitem">
-          <div class="bc-visual" aria-hidden="true">
-            <div class="v-pay">
-              <div class="prow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M2 10h20"/></svg>Mercado Pago<span class="pill pill-ok"><i></i>Ativo</span></div>
-              <div class="prow soon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M9 9h5a2 2 0 0 1 0 4H9m0 0h5.5a2 2 0 0 1 0 4H9m0-8v8m2-11v3m0 8v3"/></svg>Cripto<span class="pill pill-mut"><i></i>Planejado</span></div>
-              <div class="prow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3 3-3 3-3-3 3-3zM4 12l3-3 3 3-3 3-3-3zM14 12l3-3 3 3-3 3-3-3zM12 16l3 3-3 3-3-3 3-3z"/></svg>Freemium<span class="pill pill-ok"><i></i>Grátis</span></div>
-            </div>
-          </div>
-          <div class="bc-body">
-            <span class="lbl">Acesso &amp; pagamento</span>
-            <h3>Assinatura por ferramenta, com tier grátis onde faz sentido. <span class="tail">Cripto está planejada, ainda não lançada.</span></h3>
-          </div>
-        </article>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== CATALOG ===== -->
-<section id="catalogo" class="catalog" aria-labelledby="cat-heading">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <span class="eyebrow">Catálogo</span>
-      <h2 id="cat-heading">O que já roda no Nyx</h2>
-      <p>O catálogo começa aqui e cresce por categoria. O que está no ar aparece como está — sem promessa vazia.</p>
-    </div>
-
-    <div class="cat-featured reveal">
-      <div class="cf-body">
-        <div class="cf-head">
-          <img src="assets/logo-icon.png" alt="Ícone do TBH Tools no Nyx" width="52" height="52">
-          <div>
-            <div class="cf-name">TBH Tools</div>
-            <span class="pill pill-ok"><i></i>Undetected</span>
-          </div>
-        </div>
-        <p>Automação para <b>Task Bar Hero</b>. Crafta itens sozinho, farma stages em ciclo e otimiza Gold ou EXP enquanto você não está olhando.</p>
-        <ul class="cf-list">
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>Auto-craft — o inventário nunca enche</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>Auto-farm em ciclo, 24 horas por dia</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>Benchmark automático de stages</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>Builds importadas e compartilhadas</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>Não modifica arquivos nem lê a memória do jogo</li>
-        </ul>
-        <div class="cf-actions">
-          <a class="btn btn-primary btn-pill" href="#precos">Ver planos</a>
-          <a class="btn btn-outline btn-pill" href="https://discord.gg/FCMmgRSVbf" target="_blank" rel="noopener noreferrer">Ver no Discord</a>
-        </div>
-      </div>
-      <div class="cf-shot">
-        <img src="assets/app-home.png" alt="Interface do TBH Tools rodando dentro do Nyx — tela de farm e automação" width="1040" loading="lazy">
-      </div>
-    </div>
-
-    <div class="cat-next reveal d1" role="list">
-      <article class="cn-card" role="listitem">
-        <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 12h4m-2-2v4m6-1h.01M17 12h.01"/><rect x="2" y="7" width="20" height="11" rx="4"/></svg></div>
-        <h3>Cheats &amp; loaders <span class="pill pill-mut"><i></i>Em breve</span></h3>
-        <p>Cada um com o próprio status de detecção, no mesmo launcher e no mesmo login.</p>
-      </article>
-      <article class="cn-card" role="listitem">
-        <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 4v4M8 14h.01M16 14h.01"/></svg></div>
-        <h3>Bots companheiros <span class="pill pill-mut"><i></i>Em breve</span></h3>
-        <p>Companheiros que rodam junto com o jogo, gerenciados pelo Nyx como qualquer outra ferramenta.</p>
-      </article>
-      <article class="cn-card" role="listitem">
-        <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M8 7h8M8 12h3m5 0h.01M8 16h3m5 0h.01"/></svg></div>
-        <h3>Calculadoras &amp; utilitários <span class="pill pill-mut"><i></i>Em breve</span></h3>
-        <p>As contas que você faz na mão hoje, viradas ferramenta — várias no tier grátis.</p>
-      </article>
-    </div>
-    <p class="cat-note reveal">Novas ferramentas entram pelo próprio launcher — você não precisa reinstalar nada.</p>
-  </div>
-</section>
-
-<!-- ===== DEMO ===== -->
-<section id="demo" class="demo" aria-labelledby="demo-heading">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <span class="eyebrow">Demonstração</span>
-      <h2 id="demo-heading">Uma ferramenta em ação</h2>
-      <p>Importação e compartilhamento de builds no TBH Tools, gravado rodando de verdade.</p>
-    </div>
-    <div class="video-frame reveal" id="demoVideo">
-      <video id="vid" preload="metadata" playsinline poster="assets/app-home.png" aria-label="Vídeo demonstração do TBH Tools — sistema de builds">
-        <source src="https://agnjph6hm77ppch8.public.blob.vercel-storage.com/videos/builds-demo.mp4" type="video/mp4">
-        Seu navegador não suporta vídeo HTML5. <a href="https://discord.gg/FCMmgRSVbf">Acesse o Discord</a> para ver a demonstração.
-      </video>
-      <div class="overlay" role="button" aria-label="Reproduzir vídeo de demonstração" tabindex="0">
-        <span class="vtag">TBH Tools · Builds</span>
-        <div class="play" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
-        </div>
-        <span class="vlabel">builds.mp4</span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== PRICING ===== -->
-<section id="precos" class="pricing" aria-labelledby="price-heading">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <span class="eyebrow">Preços</span>
-      <h2 id="price-heading">Assinatura por ferramenta</h2>
-      <p>O launcher é grátis. Você paga só pelas ferramentas pagas que quiser, pelo tempo que quiser — e algumas são grátis desde sempre.</p>
-    </div>
-    <div class="price-grid" role="list">
-      <!-- Starter -->
-      <div class="price-card glass reveal" role="listitem" aria-label="Plano Starter — R$9,90 por 7 dias">
-        <span class="tier">Starter</span>
-        <p class="desc">Pra testar uma ferramenta antes de se comprometer.</p>
-        <div class="amt"><span class="cur">R$</span><span class="big">9,90</span></div>
-        <div class="period">por 7 dias</div>
-        <div class="perday">≈ R$1,41 / dia</div>
-        <div class="inc">O que vem</div>
-        <ul aria-label="Incluso no plano Starter">
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>Acesso completo à ferramenta escolhida</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>Instalação e atualização pelo launcher</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>Status de detecção ao vivo</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>Changelog e notificações</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>Suporte no Discord</li>
-        </ul>
-        <a class="btn btn-ghost btn-block" href="https://discord.gg/FCMmgRSVbf" target="_blank" rel="noopener noreferrer" aria-label="Começar com o plano Starter pelo Discord">Começar</a>
-      </div>
-
-      <!-- Basic -->
-      <div class="price-card glass reveal d1" role="listitem" aria-label="Plano Basic — R$19,90 por 30 dias">
-        <span class="tier">Basic</span>
-        <p class="desc">O equilíbrio pra quem usa todo dia.</p>
-        <div class="amt"><span class="cur">R$</span><span class="big">19,90</span></div>
-        <div class="period">por 30 dias</div>
-        <div class="perday">≈ R$0,66 / dia</div>
-        <div class="inc">O que vem</div>
-        <ul aria-label="Incluso no plano Basic">
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>Tudo do Starter</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>30 dias de acesso contínuo</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>Atualizações incluídas no período</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>Custo por dia bem menor</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>Suporte prioritário</li>
-        </ul>
-        <a class="btn btn-ghost btn-block" href="https://discord.gg/FCMmgRSVbf" target="_blank" rel="noopener noreferrer" aria-label="Assinar plano Basic pelo Discord">Assinar Basic</a>
-      </div>
-
-      <!-- Pro -->
-      <div class="price-card featured glass reveal d2" role="listitem" aria-label="Plano Pro — R$39,90 por 90 dias — Mais popular">
-        <span class="pop" aria-label="Plano mais popular">Mais popular</span>
-        <span class="tier">Pro</span>
-        <p class="desc">Melhor custo por dia. Deixa rodando a temporada toda.</p>
-        <div class="amt"><span class="cur">R$</span><span class="big">39,90</span></div>
-        <div class="period">por 90 dias <span class="save">−33% / dia</span></div>
-        <div class="perday">≈ R$0,44 / dia</div>
-        <div class="inc">O que vem</div>
-        <ul aria-label="Incluso no plano Pro">
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>Tudo do Basic</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>90 dias — o menor preço por dia</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>Acesso antecipado a novos recursos</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>Cargo exclusivo no Discord</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>Suporte prioritário</li>
-        </ul>
-        <a class="btn btn-primary btn-block" href="https://discord.gg/FCMmgRSVbf" target="_blank" rel="noopener noreferrer" aria-label="Assinar plano Pro pelo Discord">Assinar Pro</a>
-      </div>
-    </div>
-    <p class="price-note reveal">
-      Baixe o launcher grátis e assine dentro do app · Pagamento por <b>Mercado Pago</b>, cripto planejada<br>
-      Cada ferramenta tem a própria janela de acesso · Ferramentas <b>freemium</b> não precisam de plano
-    </p>
-  </div>
-</section>
-
-<!-- ===== FAQ ===== -->
-<section id="faq" class="faq" aria-labelledby="faq-heading">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <span class="eyebrow">FAQ</span>
-      <h2 id="faq-heading">Perguntas frequentes</h2>
-      <p>Não achou o que procurava? Chama a gente no Discord.</p>
-    </div>
-    <div class="faq-list">
-      <details class="faq-item glass reveal">
-        <summary class="faq-q">O que é o Nyx?
-          <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
-        <div class="faq-a">Nyx é um <b>launcher para Windows</b> que funciona como hub de um catálogo de ferramentas de jogo — cheats, automação, bots companheiros e calculadoras. Ele instala, atualiza, abre e fecha cada ferramenta e mostra o status de detecção de todas. Uma conta, um launcher, várias ferramentas.</div>
-      </details>
-      <details class="faq-item glass reveal">
-        <summary class="faq-q">Em qual sistema o Nyx funciona?
-          <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
-        <div class="faq-a">O Nyx roda em <b>Windows 10 e 11</b>. Não existe build para Mac ou Linux hoje.</div>
-      </details>
-      <details class="faq-item glass reveal">
-        <summary class="faq-q">Como eu entro na minha conta?
-          <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
-        <div class="faq-a">O login é feito <b>com Discord</b> — é a única forma de entrar. Não existe cadastro com e-mail e senha, e não está nos planos.</div>
-      </details>
-      <details class="faq-item glass reveal">
-        <summary class="faq-q">O que significa o status de detecção?
-          <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
-        <div class="faq-a">Cada ferramenta do catálogo carrega um status próprio: <b>Undetected</b> quando está funcionando normalmente, <b>Own risk</b> quando está em teste, e <b>Detected</b> quando foi desativada. O status fica visível antes de você abrir a ferramenta — não escondido num submenu.</div>
-      </details>
-      <details class="faq-item glass reveal">
-        <summary class="faq-q">Como funciona o pagamento?
-          <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
-        <div class="faq-a">Cada ferramenta tem a <b>própria assinatura</b>, com janela de acesso de 7, 30 ou 90 dias. Algumas ferramentas são gratuitas no tier <b>freemium</b>. O pagamento é feito por <b>Mercado Pago</b> dentro do próprio launcher; pagamento em cripto está planejado, mas ainda não foi lançado.</div>
-      </details>
-      <details class="faq-item glass reveal">
-        <summary class="faq-q">Preciso baixar cada ferramenta separado?
-          <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
-        <div class="faq-a">Não. Você baixa só o Nyx. O launcher cuida de <b>instalar, atualizar e abrir</b> cada ferramenta do catálogo, com o progresso aparecendo ao vivo na tela.</div>
-      </details>
-      <details class="faq-item glass reveal">
-        <summary class="faq-q">O TBH Tools continua existindo?
-          <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
-        <div class="faq-a">Sim — o <b>TBH Tools virou uma das ferramentas do catálogo</b>. O nome TBHTools deixou de ser a marca do hub; agora a marca é Nyx, e o TBH Tools é a automação de Task Bar Hero que roda dentro dele, com tudo que já tinha.</div>
-      </details>
-    </div>
-  </div>
-</section>
-
-<!-- ===== CTA BAND ===== -->
-<section class="cta-band" aria-label="Call to action — comece agora">
-  <div class="wrap">
-    <div class="cta-inner reveal">
-      <img src="assets/logo-icon.png" alt="Nyx" width="74" height="74">
-      <h2>Um download. <span class="grad-text">Tudo dentro.</span></h2>
-      <p>Baixe o launcher, entre com o Discord e escolha suas ferramentas. O resto o Nyx resolve.</p>
-      <div class="hero-cta">
-        <a class="btn btn-primary btn-lg btn-pill" href="#precos" aria-label="Ver todos os planos">Baixar o launcher</a>
-        <a class="btn btn-discord btn-lg btn-pill" href="https://discord.gg/FCMmgRSVbf" target="_blank" rel="noopener noreferrer" aria-label="Entrar no Discord do Nyx">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.5 3l-.2.4a18 18 0 0 1 4.2 1.3 18.7 18.7 0 0 0-16-.0A18 18 0 0 1 7.7 3.4L7.5 3A19.8 19.8 0 0 0 2.7 4.4 20.3 20.3 0 0 0 .2 17.9a19.9 19.9 0 0 0 6 3 14.5 14.5 0 0 0 1.3-2.1 12.9 12.9 0 0 1-2-1l.5-.4a14.2 14.2 0 0 0 12.1 0l.5.4a12.9 12.9 0 0 1-2 1A14.5 14.5 0 0 0 16.8 21a19.9 19.9 0 0 0 6-3 20.3 20.3 0 0 0-2.5-13.5ZM8.3 14.6c-1.2 0-2.1-1.1-2.1-2.4s.9-2.4 2.1-2.4 2.2 1.1 2.1 2.4-.9 2.4-2.1 2.4Zm7.4 0c-1.2 0-2.1-1.1-2.1-2.4s.9-2.4 2.1-2.4 2.2 1.1 2.1 2.4-.9 2.4-2.1 2.4Z"/></svg>
-          Entrar no Discord
-        </a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== FOOTER ===== -->
-<footer role="contentinfo">
-  <div class="wrap">
-    <div class="foot-grid">
-      <div class="foot-brand">
-        <a class="brand" href="#top" aria-label="Nyx — voltar ao topo">
-          <img src="assets/logo-icon.png" alt="Nyx" width="34" height="34">
-          <b>Nyx</b>
-        </a>
-        <p>Um launcher para todas as suas ferramentas de jogo. Cheats, automação, bots e utilitários — instalados, atualizados e abertos num só lugar.</p>
-      </div>
-      <div class="foot-cols">
-        <nav class="foot-col" aria-label="Links do produto">
-          <h4>Produto</h4>
-          <a href="#recursos">Recursos</a>
-          <a href="#catalogo">Catálogo</a>
-          <a href="#demo">Demonstração</a>
-          <a href="#precos">Preços</a>
-          <a href="#faq">FAQ</a>
-        </nav>
-        <nav class="foot-col" aria-label="Links da comunidade">
-          <h4>Comunidade</h4>
-          <a href="https://discord.gg/FCMmgRSVbf" target="_blank" rel="noopener noreferrer">Discord</a>
-          <a href="https://discord.gg/FCMmgRSVbf" target="_blank" rel="noopener noreferrer">Suporte</a>
-          <a href="#precos">Baixar</a>
-        </nav>
-      </div>
-    </div>
-    <div class="foot-bottom">
-      <span>© 2026 Nyx. Todos os direitos reservados.</span>
-      <span class="disclaimer">Nyx é um projeto independente. Os jogos citados são marcas de seus respectivos donos, sem afiliação com o Nyx ou com as ferramentas do catálogo.</span>
-    </div>
-  </div>
-</footer>
-
-<script src="app.js"></script>
-</body>
+    <!-- ===== Fonts ===== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
 </html>
