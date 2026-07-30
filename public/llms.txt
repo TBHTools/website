@@ -1,0 +1,74 @@
+# Nyx
+
+> Windows desktop launcher that acts as the hub for a catalog of game tools — cheats, automation, companion bots and calculators. Nyx installs, updates, launches and closes each tool and surfaces a live detection status for every one of them. Nyx supersedes the earlier "TBHTools" brand, which is now one of the tools in the catalog.
+
+## What it is
+
+Nyx is an Electron launcher for Windows that puts several game tools behind one account and one app. It is deliberately not a single-product loader: the catalog is heterogeneous and grows by category. Each tool has its own install/update/launch/close lifecycle, its own access window (or a freemium tier) and its own detection status.
+
+## Key features
+
+- **Per-tool detection status**: every catalog entry carries `Undetected` (working), `Own risk` (in testing) or `Detected` (disabled). The status is visible before the tool is launched.
+- **Managed lifecycle**: install, update, launch and close for each tool, with live progress in the interface.
+- **Multi-category catalog**: cheats & loaders, automation, companion bots, calculators and utilities.
+- **Discord sign-in**: the only authentication method. There is no email/password flow.
+- **Per-tool changelog and account notifications**, fetched live.
+- **Freemium tier**: some tools are free and need no subscription.
+
+## Getting the launcher
+
+The launcher is **not a public download**. Access is gated behind a plan:
+
+1. Sign in on the website with Discord.
+2. Take a plan on a tool in the market.
+3. The Windows build unlocks in the account dashboard once payment clears.
+4. Sign in inside the launcher with the same Discord account.
+
+The dashboard also shows the time remaining on every licence.
+
+## Catalog categories
+
+| Category           | State            |
+|--------------------|------------------|
+| Automation         | live (TBH Tools) |
+| Cheats & loaders   | coming soon      |
+| Companion bots     | coming soon      |
+| Calculators        | coming soon      |
+| Utilities          | coming soon      |
+
+## Tools in the catalog
+
+### TBH Tools — automation for Task Bar Hero (live)
+
+- Auto-craft: crafts items while you farm or sleep, so the inventory never fills up
+- Auto-farm: cycles between stages on its own, around the clock
+- Automatic benchmarking: measures what the current build can clear and picks the farm route to maximise Gold or EXP
+- Imports hero builds with no manual setup
+- Shares builds with the community
+- Does not modify game files, does not read process memory and does not alter game integrity — it only reads what is already on screen
+
+## Pricing
+
+Subscriptions are **per tool**, each with its own access window. The launcher itself is free once unlocked by a plan. Plans are served from the backend at `/api/payment/plans`; at the time of writing that is a single plan:
+
+| Plan | Price    | Duration | Cost/day  |
+|------|----------|----------|-----------|
+| Pro  | R$ 49.90 | 30 days  | ≈ R$ 1.66 |
+
+Freemium tools require no plan.
+
+## Payment
+
+- **Mercado Pago**: live today, inside the launcher.
+- **Crypto**: planned, not shipped.
+
+## Compatibility
+
+- Windows 10 and Windows 11
+- No macOS or Linux build
+
+## Links
+
+- Site: https://nyx.thur.dev
+- Discord: https://discord.gg/FCMmgRSVbf
+- Download: unlocked in the dashboard after a plan is active
