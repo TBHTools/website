@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://tbhtools.thur.dev/sitemap.xml
+Sitemap: https://nyx.thur.dev/sitemap.xml
